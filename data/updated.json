@@ -6,7 +6,7 @@
     "people": "2026-11-24",
     "timeline": "2026-11-22",
     "biography": "2026-11-10",
-    "publications": "2026-11-27",
+    "publications": "2026-11-29",
     "places": "2026-11-24",
     "legacy": "2026-11-24",
     "books": "2026-11-24",
@@ -24,7 +24,9 @@
     "content/publications/vo-ves-golos-razbor.md": "2026-11-24",
     "content/publications/horosho-schet-i-refren.md": "2026-11-25",
     "content/publications/vladimir-ilich-lenin-razbor.md": "2026-11-26",
-    "content/publications/neobychaynoe-priklyuchenie-razbor.md": "2026-11-27"
+    "content/publications/neobychaynoe-priklyuchenie-razbor.md": "2026-11-27",
+    "content/publications/banya-razbor.md": "2026-11-29",
+    "content/publications/klop-razbor.md": "2026-11-29"
   },
   "note": "Даты последнего изменения по разделам. Обновляется скриптом scripts/last-updated.mjs из истории git; в CI без истории используется этот файл."
 }
