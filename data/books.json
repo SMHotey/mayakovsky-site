@@ -296,43 +296,6 @@
     "coverHeight": 522
   },
   {
-    "id": "kem-byt-7832773",
-    "productId": "7832773",
-    "title": "ВНЕКЛАССНОЕ ЧТЕНИЕ. В.Маяковский. КЕМ БЫТЬ?",
-    "format": "Бумажная книга",
-    "publisher": "Проф-Пресс",
-    "isbn": "978-5-378-29604-0",
-    "pages": 112,
-    "coverType": "",
-    "productUrl": "https://www.chitai-gorod.ru/product/kem-byt-7832773",
-    "stores": [
-      "chitai-gorod"
-    ],
-    "links": [
-      {
-        "store": "chitai-gorod",
-        "url": "https://www.chitai-gorod.ru/r/WSPoj?erid=2W5zFHAsSPc"
-      }
-    ],
-    "category": "Детям",
-    "tags": [
-      "Детям",
-      "Проф-Пресс"
-    ],
-    "searchQuery": "Маяковский ВНЕКЛАССНОЕ ЧТЕНИЕ. В.Маяковский. КЕМ БЫТЬ?",
-    "cover": "/img/books/kem-byt-7832773.jpg",
-    "coverWebp": "/img/books/kem-byt-7832773.webp",
-    "coverAlt": "ВНЕКЛАССНОЕ ЧТЕНИЕ. В.Маяковский. КЕМ БЫТЬ? — обложка издания",
-    "coverCredit": "Фото: Читай-город",
-    "price": 348,
-    "priceCurrency": "RUB",
-    "availability": "InStock",
-    "priceCheckedAt": "2026-11-10",
-    "annotation": "Детская подборка: короткие строки, крупный шрифт, простые картинки. 112 с., Проф-Пресс.",
-    "coverWidth": 400,
-    "coverHeight": 608
-  },
-  {
     "id": "samym-malenkim-v-mayakovskiy-chto-takoe-horosho-i-chto-takoe-ploho-2960425",
     "productId": "2960425",
     "title": "САМЫМ МАЛЕНЬКИМ. В.Маяковский. ЧТО ТАКОЕ ХОРОШО И ЧТО ТАКОЕ ПЛОХО",
@@ -701,43 +664,6 @@
     "annotation": "Детская подборка: короткие строки, крупный шрифт, простые картинки. 80 с., Махаон.",
     "coverWidth": 400,
     "coverHeight": 588
-  },
-  {
-    "id": "vo-ves-golos-8006555",
-    "productId": "8006555",
-    "title": "Во весь голос",
-    "format": "Бумажная книга",
-    "publisher": "Эксмо",
-    "isbn": "978-5-04-188121-4",
-    "pages": 448,
-    "coverType": "",
-    "productUrl": "https://www.chitai-gorod.ru/product/vo-ves-golos-8006555",
-    "stores": [
-      "chitai-gorod"
-    ],
-    "links": [
-      {
-        "store": "chitai-gorod",
-        "url": "https://www.chitai-gorod.ru/r/NhlXA?erid=2W5zFHW9H46"
-      }
-    ],
-    "category": "Стихотворения",
-    "tags": [
-      "Стихотворения",
-      "Эксмо"
-    ],
-    "searchQuery": "Маяковский Во весь голос",
-    "cover": "/img/books/vo-ves-golos-8006555.jpg",
-    "coverWebp": "/img/books/vo-ves-golos-8006555.webp",
-    "coverAlt": "Во весь голос — обложка издания",
-    "coverCredit": "Фото: Читай-город",
-    "price": 198,
-    "priceCurrency": "RUB",
-    "availability": "InStock",
-    "priceCheckedAt": "2026-11-10",
-    "annotation": "Стихотворения в хронологическом порядке — видно, как меняется голос. 448 с., Эксмо.",
-    "coverWidth": 400,
-    "coverHeight": 626
   },
   {
     "id": "vo-ves-golos-stihotvoreniya-i-poemy-2992904",
@@ -1294,43 +1220,6 @@
     "coverHeight": 617
   },
   {
-    "id": "stihotvoreniya-7862634",
-    "productId": "7862634",
-    "title": "Стихотворения",
-    "format": "Бумажная книга",
-    "publisher": "Эксмо",
-    "isbn": "978-5-04-118627-2",
-    "pages": 416,
-    "coverType": "",
-    "productUrl": "https://www.chitai-gorod.ru/product/stihotvoreniya-7862634",
-    "stores": [
-      "chitai-gorod"
-    ],
-    "links": [
-      {
-        "store": "chitai-gorod",
-        "url": "https://www.chitai-gorod.ru/r/cQWTg?erid=2W5zFHwM4qx"
-      }
-    ],
-    "category": "Стихотворения",
-    "tags": [
-      "Стихотворения",
-      "Эксмо"
-    ],
-    "searchQuery": "Маяковский Стихотворения",
-    "cover": "/img/books/stihotvoreniya-7862634.jpg",
-    "coverWebp": "/img/books/stihotvoreniya-7862634.webp",
-    "coverAlt": "Стихотворения — обложка издания",
-    "coverCredit": "Фото: Читай-город",
-    "price": 300,
-    "priceCurrency": "RUB",
-    "availability": "InStock",
-    "priceCheckedAt": "2026-11-10",
-    "annotation": "Только стихотворения: лирика разных лет, без прозы и поэм. 416 с., Эксмо.",
-    "coverWidth": 400,
-    "coverHeight": 596
-  },
-  {
     "id": "vo-ves-golos-stihotvoreniya-i-poemy-7851071",
     "productId": "7851071",
     "title": "Во весь голос. Стихотворения и поэмы",
@@ -1479,43 +1368,6 @@
     "coverHeight": 409
   },
   {
-    "id": "lucsie-belye-stihi-8089386",
-    "productId": "8089386",
-    "title": "Лучшие белые стихи",
-    "format": "Бумажная книга",
-    "publisher": "АСТ",
-    "isbn": "978-5-17-174168-6",
-    "pages": 224,
-    "coverType": "",
-    "productUrl": "https://www.chitai-gorod.ru/product/lucsie-belye-stihi-8089386",
-    "stores": [
-      "chitai-gorod"
-    ],
-    "links": [
-      {
-        "store": "chitai-gorod",
-        "url": "https://www.chitai-gorod.ru/r/kEiWr?erid=2W5zFJ4m1Fg"
-      }
-    ],
-    "category": "Стихотворения",
-    "tags": [
-      "Стихотворения",
-      "АСТ"
-    ],
-    "searchQuery": "Маяковский Лучшие белые стихи",
-    "cover": "/img/books/lucsie-belye-stihi-8089386.jpg",
-    "coverWebp": "/img/books/lucsie-belye-stihi-8089386.webp",
-    "coverAlt": "Лучшие белые стихи — обложка издания",
-    "coverCredit": "Фото: Читай-город",
-    "price": 288,
-    "priceCurrency": "RUB",
-    "availability": "InStock",
-    "priceCheckedAt": "2026-11-10",
-    "annotation": "Только стихотворения: лирика разных лет, без прозы и поэм. 224 с., АСТ.",
-    "coverWidth": 400,
-    "coverHeight": 551
-  },
-  {
     "id": "vo-ves-golos-stihotvoreniya-i-poemy-7851060",
     "productId": "7851060",
     "title": "Во весь голос. Стихотворения и поэмы",
@@ -1662,43 +1514,6 @@
     "annotation": "Поэмы собраны отдельно: сюжетный, повествовательный Маяковский. 1312 с., Эксмо.",
     "coverWidth": 400,
     "coverHeight": 601
-  },
-  {
-    "id": "vo-ves-golos-8024540",
-    "productId": "8024540",
-    "title": "Во весь голос",
-    "format": "Бумажная книга",
-    "publisher": "Эксмо",
-    "isbn": "978-5-04-194988-4",
-    "pages": 352,
-    "coverType": "",
-    "productUrl": "https://www.chitai-gorod.ru/product/vo-ves-golos-8024540",
-    "stores": [
-      "chitai-gorod"
-    ],
-    "links": [
-      {
-        "store": "chitai-gorod",
-        "url": "https://www.chitai-gorod.ru/r/ChjJS?erid=2W5zFJDevwk"
-      }
-    ],
-    "category": "Стихотворения",
-    "tags": [
-      "Стихотворения",
-      "Эксмо"
-    ],
-    "searchQuery": "Маяковский Во весь голос",
-    "cover": "/img/books/vo-ves-golos-8024540.jpg",
-    "coverWebp": "/img/books/vo-ves-golos-8024540.webp",
-    "coverAlt": "Во весь голос — обложка издания",
-    "coverCredit": "Фото: Читай-город",
-    "price": 258,
-    "priceCurrency": "RUB",
-    "availability": "InStock",
-    "priceCheckedAt": "2026-11-10",
-    "annotation": "Сборник лирики — то, что чаще всего ищут: город, любовь, сатира, поздние строки. 352 с., Эксмо.",
-    "coverWidth": 400,
-    "coverHeight": 526
   },
   {
     "id": "chto-takoe-horosho-1668532",
@@ -1997,43 +1812,6 @@
     "coverHeight": 494
   },
   {
-    "id": "dobrye-skazki-i-stihi-7422758",
-    "productId": "7422758",
-    "title": "Добрые сказки и стихи",
-    "format": "Бумажная книга",
-    "publisher": "РОСМЭН",
-    "isbn": "978-5-353-06810-5",
-    "pages": 80,
-    "coverType": "",
-    "productUrl": "https://www.chitai-gorod.ru/product/dobrye-skazki-i-stihi-7422758",
-    "stores": [
-      "chitai-gorod"
-    ],
-    "links": [
-      {
-        "store": "chitai-gorod",
-        "url": "https://www.chitai-gorod.ru/r/CRufw?erid=2W5zFJSzpUr"
-      }
-    ],
-    "category": "Стихотворения",
-    "tags": [
-      "Стихотворения",
-      "РОСМЭН"
-    ],
-    "searchQuery": "Маяковский Добрые сказки и стихи",
-    "cover": "/img/books/dobrye-skazki-i-stihi-7422758.jpg",
-    "coverWebp": "/img/books/dobrye-skazki-i-stihi-7422758.webp",
-    "coverAlt": "Добрые сказки и стихи — обложка издания",
-    "coverCredit": "Фото: Читай-город",
-    "price": 258,
-    "priceCurrency": "RUB",
-    "availability": "InStock",
-    "priceCheckedAt": "2026-11-10",
-    "annotation": "Только стихотворения: лирика разных лет, без прозы и поэм. 80 с., РОСМЭН.",
-    "coverWidth": 400,
-    "coverHeight": 516
-  },
-  {
     "id": "ruki-transhey-stihi-o-mirovoy-voyne-3070951",
     "productId": "3070951",
     "title": "Руки траншей Стихи о Мировой войне",
@@ -2177,43 +1955,6 @@
     "availability": "InStock",
     "priceCheckedAt": "2026-11-10",
     "annotation": "И лирика, и крупные вещи в одном томе — от «А вы могли бы?» до «Во весь голос». 192 с., АСТ.",
-    "coverWidth": 400,
-    "coverHeight": 629
-  },
-  {
-    "id": "stihotvoreniya-i-poemy-7642872",
-    "productId": "7642872",
-    "title": "Стихотворения и поэмы",
-    "format": "Бумажная книга",
-    "publisher": "АСТ",
-    "isbn": "978-5-17-108264-2",
-    "pages": 192,
-    "coverType": "",
-    "productUrl": "https://www.chitai-gorod.ru/product/stihotvoreniya-i-poemy-7642872",
-    "stores": [
-      "chitai-gorod"
-    ],
-    "links": [
-      {
-        "store": "chitai-gorod",
-        "url": "https://www.chitai-gorod.ru/r/Zgrhc?erid=2W5zFJaQkta"
-      }
-    ],
-    "category": "Стихотворения и поэмы",
-    "tags": [
-      "Стихотворения и поэмы",
-      "АСТ"
-    ],
-    "searchQuery": "Маяковский Стихотворения и поэмы",
-    "cover": "/img/books/stihotvoreniya-i-poemy-7642872.jpg",
-    "coverWebp": "/img/books/stihotvoreniya-i-poemy-7642872.webp",
-    "coverAlt": "Стихотворения и поэмы — обложка издания",
-    "coverCredit": "Фото: Читай-город",
-    "price": 204,
-    "priceCurrency": "RUB",
-    "availability": "InStock",
-    "priceCheckedAt": "2026-11-10",
-    "annotation": "Стихи и поэмы вместе: обычный набор издания для «Маяковского на всю жизнь». 192 с., АСТ.",
     "coverWidth": 400,
     "coverHeight": 629
   },
@@ -2438,43 +2179,6 @@
     "annotation": "Детские книги Маяковского: «Что такое хорошо и что такое плохо», «Кем быть?», «Конь-огонь». 64 с., Стрекоза.",
     "coverWidth": 400,
     "coverHeight": 602
-  },
-  {
-    "id": "vse-luchshie-proizvedeniya-dlya-detey-5-7-let-7763893",
-    "productId": "7763893",
-    "title": "Все лучшие произведения для детей. 5–7 лет",
-    "format": "Бумажная книга",
-    "publisher": "Оникс",
-    "isbn": "978-5-4451-0740-8",
-    "pages": 256,
-    "coverType": "",
-    "productUrl": "https://www.chitai-gorod.ru/product/vse-luchshie-proizvedeniya-dlya-detey-5-7-let-7763893",
-    "stores": [
-      "chitai-gorod"
-    ],
-    "links": [
-      {
-        "store": "chitai-gorod",
-        "url": "https://www.chitai-gorod.ru/r/KFxBS?erid=2W5zFJknfrz"
-      }
-    ],
-    "category": "Стихотворения",
-    "tags": [
-      "Стихотворения",
-      "Оникс"
-    ],
-    "searchQuery": "Маяковский Все лучшие произведения для детей. 5–7 лет",
-    "cover": "/img/books/vse-luchshie-proizvedeniya-dlya-detey-5-7-let-7763893.jpg",
-    "coverWebp": "/img/books/vse-luchshie-proizvedeniya-dlya-detey-5-7-let-7763893.webp",
-    "coverAlt": "Все лучшие произведения для детей. 5–7 лет — обложка издания",
-    "coverCredit": "Фото: Читай-город",
-    "price": 570,
-    "priceCurrency": "RUB",
-    "availability": "InStock",
-    "priceCheckedAt": "2026-11-10",
-    "annotation": "Стихотворения в хронологическом порядке — видно, как меняется голос. 256 с., Оникс.",
-    "coverWidth": 400,
-    "coverHeight": 523
   },
   {
     "id": "chto-takoe-horosho-i-chto-takoe-ploho-2681620",
@@ -2919,43 +2623,6 @@
     "annotation": "Издание для семейного чтения — с теми стихами, которые легко учатся наизусть. 64 с., Махаон.",
     "coverWidth": 400,
     "coverHeight": 526
-  },
-  {
-    "id": "stihotvoreniya-poemy-7657994",
-    "productId": "7657994",
-    "title": "Стихотворения. Поэмы",
-    "format": "Бумажная книга",
-    "publisher": "Эксмо",
-    "isbn": "978-5-04-094929-8",
-    "pages": 608,
-    "coverType": "",
-    "productUrl": "https://www.chitai-gorod.ru/product/stihotvoreniya-poemy-7657994",
-    "stores": [
-      "chitai-gorod"
-    ],
-    "links": [
-      {
-        "store": "chitai-gorod",
-        "url": "https://www.chitai-gorod.ru/r/wxQvD?erid=2W5zFK64WXU"
-      }
-    ],
-    "category": "Поэмы",
-    "tags": [
-      "Поэмы",
-      "Эксмо"
-    ],
-    "searchQuery": "Маяковский Стихотворения. Поэмы",
-    "cover": "/img/books/stihotvoreniya-poemy-7657994.jpg",
-    "coverWebp": "/img/books/stihotvoreniya-poemy-7657994.webp",
-    "coverAlt": "Стихотворения. Поэмы — обложка издания",
-    "coverCredit": "Фото: Читай-город",
-    "price": 330,
-    "priceCurrency": "RUB",
-    "availability": "InStock",
-    "priceCheckedAt": "2026-11-10",
-    "annotation": "Поэмы собраны отдельно: сюжетный, повествовательный Маяковский. 608 с., Эксмо.",
-    "coverWidth": 400,
-    "coverHeight": 629
   },
   {
     "id": "horosho-stihotvoreniya-poemy-2976861",
