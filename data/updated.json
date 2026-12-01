@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-11-30",
+  "generatedAt": "2026-12-01",
   "sections": {
     "structure": "2026-11-29",
     "works": "2026-11-10",
     "people": "2026-11-24",
     "timeline": "2026-11-22",
     "biography": "2026-11-10",
-    "publications": "2026-11-29",
+    "publications": "2026-11-30",
     "places": "2026-11-24",
     "legacy": "2026-11-24",
     "books": "2026-11-30",
@@ -26,7 +26,8 @@
     "content/publications/vladimir-ilich-lenin-razbor.md": "2026-11-26",
     "content/publications/neobychaynoe-priklyuchenie-razbor.md": "2026-11-27",
     "content/publications/banya-razbor.md": "2026-11-29",
-    "content/publications/klop-razbor.md": "2026-11-29"
+    "content/publications/klop-razbor.md": "2026-11-29",
+    "content/publications/levyy-marsh-razbor.md": "2026-11-30"
   },
   "note": "Даты последнего изменения по разделам. Обновляется скриптом scripts/last-updated.mjs из истории git; в CI без истории используется этот файл."
 }
