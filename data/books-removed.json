@@ -1,88 +1,102 @@
 {
-  "items": [
-    {
-      "id": "detyam-7954246",
-      "title": "Детям",
-      "productUrl": "https://www.chitai-gorod.ru/product/detyam-7954246",
-      "removedAt": "2026-11-24",
-      "why": "партнёрская ссылка и карточка товара отдают 404"
-    },
-    {
-      "id": "chto-takoe-horosho-stihi-malysham-7967905",
-      "title": "Что такое хорошо? Стихи малышам (ил. В. Канивца)",
-      "productUrl": "https://www.chitai-gorod.ru/product/chto-takoe-horosho-stihi-malysham-7967905",
-      "removedAt": "2026-11-24",
-      "why": "партнёрская ссылка и карточка товара отдают 404"
-    },
-    {
-      "id": "stihotvoreniya-7639759",
-      "title": "Стихотворения",
-      "productUrl": "https://www.chitai-gorod.ru/product/stihotvoreniya-7639759",
-      "removedAt": "2026-11-24",
-      "why": "партнёрская ссылка и карточка товара отдают 404"
-    },
-    {
-      "id": "kem-byt-7832773",
-      "title": "ВНЕКЛАССНОЕ ЧТЕНИЕ. В.Маяковский. КЕМ БЫТЬ?",
-      "productUrl": "https://www.chitai-gorod.ru/product/kem-byt-7832773",
-      "removedAt": "2026-11-30",
-      "why": "партнёрская ссылка и карточка товара отдают 404"
-    },
-    {
-      "id": "vo-ves-golos-8006555",
-      "title": "Во весь голос",
-      "productUrl": "https://www.chitai-gorod.ru/product/vo-ves-golos-8006555",
-      "removedAt": "2026-11-30",
-      "why": "партнёрская ссылка и карточка товара отдают 404"
-    },
-    {
-      "id": "stihotvoreniya-7862634",
-      "title": "Стихотворения",
-      "productUrl": "https://www.chitai-gorod.ru/product/stihotvoreniya-7862634",
-      "removedAt": "2026-11-30",
-      "why": "партнёрская ссылка и карточка товара отдают 404"
-    },
-    {
-      "id": "lucsie-belye-stihi-8089386",
-      "title": "Лучшие белые стихи",
-      "productUrl": "https://www.chitai-gorod.ru/product/lucsie-belye-stihi-8089386",
-      "removedAt": "2026-11-30",
-      "why": "партнёрская ссылка и карточка товара отдают 404"
-    },
-    {
-      "id": "vo-ves-golos-8024540",
-      "title": "Во весь голос",
-      "productUrl": "https://www.chitai-gorod.ru/product/vo-ves-golos-8024540",
-      "removedAt": "2026-11-30",
-      "why": "партнёрская ссылка и карточка товара отдают 404"
-    },
-    {
-      "id": "dobrye-skazki-i-stihi-7422758",
-      "title": "Добрые сказки и стихи",
-      "productUrl": "https://www.chitai-gorod.ru/product/dobrye-skazki-i-stihi-7422758",
-      "removedAt": "2026-11-30",
-      "why": "партнёрская ссылка и карточка товара отдают 404"
-    },
-    {
-      "id": "stihotvoreniya-i-poemy-7642872",
-      "title": "Стихотворения и поэмы",
-      "productUrl": "https://www.chitai-gorod.ru/product/stihotvoreniya-i-poemy-7642872",
-      "removedAt": "2026-11-30",
-      "why": "партнёрская ссылка и карточка товара отдают 404"
-    },
-    {
-      "id": "vse-luchshie-proizvedeniya-dlya-detey-5-7-let-7763893",
-      "title": "Все лучшие произведения для детей. 5–7 лет",
-      "productUrl": "https://www.chitai-gorod.ru/product/vse-luchshie-proizvedeniya-dlya-detey-5-7-let-7763893",
-      "removedAt": "2026-11-30",
-      "why": "партнёрская ссылка и карточка товара отдают 404"
-    },
-    {
-      "id": "stihotvoreniya-poemy-7657994",
-      "title": "Стихотворения. Поэмы",
-      "productUrl": "https://www.chitai-gorod.ru/product/stihotvoreniya-poemy-7657994",
-      "removedAt": "2026-11-30",
-      "why": "партнёрская ссылка и карточка товара отдают 404"
-    }
-  ]
+    "items": [
+        {
+            "id": "detyam-7954246",
+            "title": "Детям",
+            "productUrl": "https://www.chitai-gorod.ru/product/detyam-7954246",
+            "removedAt": "2026-11-24",
+            "why": "партнёрская ссылка и карточка товара отдают 404"
+        },
+        {
+            "id": "chto-takoe-horosho-stihi-malysham-7967905",
+            "title": "Что такое хорошо? Стихи малышам (ил. В. Канивца)",
+            "productUrl": "https://www.chitai-gorod.ru/product/chto-takoe-horosho-stihi-malysham-7967905",
+            "removedAt": "2026-11-24",
+            "why": "партнёрская ссылка и карточка товара отдают 404"
+        },
+        {
+            "id": "stihotvoreniya-7639759",
+            "title": "Стихотворения",
+            "productUrl": "https://www.chitai-gorod.ru/product/stihotvoreniya-7639759",
+            "removedAt": "2026-11-24",
+            "why": "партнёрская ссылка и карточка товара отдают 404"
+        },
+        {
+            "id": "kem-byt-7832773",
+            "title": "ВНЕКЛАССНОЕ ЧТЕНИЕ. В.Маяковский. КЕМ БЫТЬ?",
+            "productUrl": "https://www.chitai-gorod.ru/product/kem-byt-7832773",
+            "removedAt": "2026-11-30",
+            "why": "партнёрская ссылка и карточка товара отдают 404"
+        },
+        {
+            "id": "vo-ves-golos-8006555",
+            "title": "Во весь голос",
+            "productUrl": "https://www.chitai-gorod.ru/product/vo-ves-golos-8006555",
+            "removedAt": "2026-11-30",
+            "why": "партнёрская ссылка и карточка товара отдают 404"
+        },
+        {
+            "id": "stihotvoreniya-7862634",
+            "title": "Стихотворения",
+            "productUrl": "https://www.chitai-gorod.ru/product/stihotvoreniya-7862634",
+            "removedAt": "2026-11-30",
+            "why": "партнёрская ссылка и карточка товара отдают 404"
+        },
+        {
+            "id": "lucsie-belye-stihi-8089386",
+            "title": "Лучшие белые стихи",
+            "productUrl": "https://www.chitai-gorod.ru/product/lucsie-belye-stihi-8089386",
+            "removedAt": "2026-11-30",
+            "why": "партнёрская ссылка и карточка товара отдают 404"
+        },
+        {
+            "id": "vo-ves-golos-8024540",
+            "title": "Во весь голос",
+            "productUrl": "https://www.chitai-gorod.ru/product/vo-ves-golos-8024540",
+            "removedAt": "2026-11-30",
+            "why": "партнёрская ссылка и карточка товара отдают 404"
+        },
+        {
+            "id": "dobrye-skazki-i-stihi-7422758",
+            "title": "Добрые сказки и стихи",
+            "productUrl": "https://www.chitai-gorod.ru/product/dobrye-skazki-i-stihi-7422758",
+            "removedAt": "2026-11-30",
+            "why": "партнёрская ссылка и карточка товара отдают 404"
+        },
+        {
+            "id": "stihotvoreniya-i-poemy-7642872",
+            "title": "Стихотворения и поэмы",
+            "productUrl": "https://www.chitai-gorod.ru/product/stihotvoreniya-i-poemy-7642872",
+            "removedAt": "2026-11-30",
+            "why": "партнёрская ссылка и карточка товара отдают 404"
+        },
+        {
+            "id": "vse-luchshie-proizvedeniya-dlya-detey-5-7-let-7763893",
+            "title": "Все лучшие произведения для детей. 5–7 лет",
+            "productUrl": "https://www.chitai-gorod.ru/product/vse-luchshie-proizvedeniya-dlya-detey-5-7-let-7763893",
+            "removedAt": "2026-11-30",
+            "why": "партнёрская ссылка и карточка товара отдают 404"
+        },
+        {
+            "id": "stihotvoreniya-poemy-7657994",
+            "title": "Стихотворения. Поэмы",
+            "productUrl": "https://www.chitai-gorod.ru/product/stihotvoreniya-poemy-7657994",
+            "removedAt": "2026-11-30",
+            "why": "партнёрская ссылка и карточка товара отдают 404"
+        },
+        {
+            "id": "chto-takoe-horosho-i-chto-takoe-ploho-stihi-7987404",
+            "title": "Что такое хорошо и что такое плохо. Стихи",
+            "productUrl": "https://www.chitai-gorod.ru/product/chto-takoe-horosho-i-chto-takoe-ploho-stihi-7987404",
+            "removedAt": "2026-12-07",
+            "why": "партнёрская ссылка и карточка товара отдают 404"
+        },
+        {
+            "id": "chto-takoe-horosho-i-chto-takoe-ploho-7515596",
+            "title": "Что такое хорошо и что такое плохо?",
+            "productUrl": "https://www.chitai-gorod.ru/product/chto-takoe-horosho-i-chto-takoe-ploho-7515596",
+            "removedAt": "2026-12-07",
+            "why": "партнёрская ссылка и карточка товара отдают 404"
+        }
+    ]
 }
