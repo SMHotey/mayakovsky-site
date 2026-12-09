@@ -6,7 +6,7 @@
     "people": "2026-11-24",
     "timeline": "2026-11-22",
     "biography": "2026-11-10",
-    "publications": "2026-12-08",
+    "publications": "2026-12-09",
     "places": "2026-11-24",
     "legacy": "2026-11-24",
     "books": "2026-12-07",
@@ -35,7 +35,8 @@
     "content/publications/razgovor-s-fininspektorom-razbor.md": "2026-12-06",
     "content/publications/poslushayte-razbor.md": "2026-12-06",
     "content/publications/stihi-o-sovetskom-pasporte-razbor.md": "2026-12-07",
-    "content/publications/sergeyu-eseninu-razbor.md": "2026-12-08"
+    "content/publications/sergeyu-eseninu-razbor.md": "2026-12-08",
+    "content/publications/letayushchiy-proletariy-razbor.md": "2026-12-09"
   },
   "note": "Даты последнего изменения по разделам. Обновляется скриптом scripts/last-updated.mjs из истории git; в CI без истории используется этот файл."
 }
