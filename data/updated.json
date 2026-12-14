@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-13",
+  "generatedAt": "2026-12-14",
   "sections": {
-    "structure": "2026-12-09",
+    "structure": "2026-12-13",
     "works": "2026-12-11",
     "people": "2026-11-24",
     "timeline": "2026-11-22",
     "biography": "2026-11-10",
-    "publications": "2026-12-12",
+    "publications": "2026-12-13",
     "places": "2026-11-24",
     "legacy": "2026-11-24",
     "books": "2026-12-07",
@@ -39,7 +39,8 @@
     "content/publications/letayushchiy-proletariy-razbor.md": "2026-12-09",
     "content/publications/150-000-000-razbor.md": "2026-12-10",
     "content/publications/kem-byt-razbor.md": "2026-12-11",
-    "content/publications/o-dryani-razbor.md": "2026-12-12"
+    "content/publications/o-dryani-razbor.md": "2026-12-12",
+    "content/publications/misteriya-buff-razbor.md": "2026-12-13"
   },
   "note": "Даты последнего изменения по разделам. Обновляется скриптом scripts/last-updated.mjs из истории git; в CI без истории используется этот файл."
 }
