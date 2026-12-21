@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-20",
+  "generatedAt": "2026-12-21",
   "sections": {
     "structure": "2026-12-13",
     "works": "2026-12-11",
     "people": "2026-11-24",
     "timeline": "2026-11-22",
     "biography": "2026-11-10",
-    "publications": "2026-12-19",
+    "publications": "2026-12-20",
     "places": "2026-11-24",
     "legacy": "2026-11-24",
     "books": "2026-12-07",
@@ -46,7 +46,8 @@
     "content/publications/horoshee-otnoshenie-k-loshadyam-razbor.md": "2026-12-16",
     "content/publications/pyatyy-internatsional-razbor.md": "2026-12-17",
     "content/publications/iv-internatsional-razbor.md": "2026-12-18",
-    "content/publications/razgovor-s-tovarishchem-leninym-razbor.md": "2026-12-19"
+    "content/publications/razgovor-s-tovarishchem-leninym-razbor.md": "2026-12-19",
+    "content/publications/revolyutsiya-poetohronika-razbor.md": "2026-12-20"
   },
   "note": "Даты последнего изменения по разделам. Обновляется скриптом scripts/last-updated.mjs из истории git; в CI без истории используется этот файл."
 }
