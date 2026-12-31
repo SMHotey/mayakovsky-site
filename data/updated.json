@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-30",
+  "generatedAt": "2026-12-31",
   "sections": {
     "structure": "2026-12-22",
     "works": "2026-12-11",
     "people": "2026-11-24",
     "timeline": "2026-11-22",
     "biography": "2026-11-10",
-    "publications": "2026-12-29",
+    "publications": "2026-12-30",
     "places": "2026-11-24",
     "legacy": "2026-11-24",
     "books": "2026-12-07",
@@ -53,7 +53,8 @@
     "content/publications/skripka-i-nemnozhko-nervno-razbor.md": "2026-12-23",
     "content/publications/byurokratiada-razbor.md": "2026-12-25",
     "content/publications/tovarishchu-nette-razbor.md": "2026-12-26",
-    "content/publications/pismo-tatyane-yakovlevoy-razbor.md": "2026-12-29"
+    "content/publications/pismo-tatyane-yakovlevoy-razbor.md": "2026-12-29",
+    "content/publications/ya-sam-razbor.md": "2026-12-30"
   },
   "note": "Даты последнего изменения по разделам. Обновляется скриптом scripts/last-updated.mjs из истории git; в CI без истории используется этот файл."
 }
