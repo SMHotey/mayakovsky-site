@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-31",
+  "generatedAt": "2027-01-01",
   "sections": {
     "structure": "2026-12-22",
-    "works": "2026-12-11",
+    "works": "2026-12-31",
     "people": "2026-11-24",
     "timeline": "2026-11-22",
     "biography": "2026-11-10",
-    "publications": "2026-12-30",
+    "publications": "2026-12-31",
     "places": "2026-11-24",
     "legacy": "2026-11-24",
     "books": "2026-12-07",
@@ -21,7 +21,7 @@
     "content/publications/oblako-v-shtanah-razbor.md": "2026-11-24",
     "content/publications/pro-eto-o-lyubvi.md": "2026-11-24",
     "content/publications/fleyta-pozvonochnik-razbor.md": "2026-11-24",
-    "content/publications/vo-ves-golos-razbor.md": "2026-11-24",
+    "content/publications/vo-ves-golos-razbor.md": "2026-12-31",
     "content/publications/horosho-schet-i-refren.md": "2026-11-25",
     "content/publications/vladimir-ilich-lenin-razbor.md": "2026-11-26",
     "content/publications/neobychaynoe-priklyuchenie-razbor.md": "2026-11-27",
@@ -38,7 +38,7 @@
     "content/publications/sergeyu-eseninu-razbor.md": "2026-12-08",
     "content/publications/letayushchiy-proletariy-razbor.md": "2026-12-09",
     "content/publications/150-000-000-razbor.md": "2026-12-10",
-    "content/publications/kem-byt-razbor.md": "2026-12-11",
+    "content/publications/kem-byt-razbor.md": "2026-12-31",
     "content/publications/o-dryani-razbor.md": "2026-12-12",
     "content/publications/misteriya-buff-razbor.md": "2026-12-13",
     "content/publications/yubileynoe-razbor.md": "2026-12-14",
@@ -54,7 +54,8 @@
     "content/publications/byurokratiada-razbor.md": "2026-12-25",
     "content/publications/tovarishchu-nette-razbor.md": "2026-12-26",
     "content/publications/pismo-tatyane-yakovlevoy-razbor.md": "2026-12-29",
-    "content/publications/ya-sam-razbor.md": "2026-12-30"
+    "content/publications/ya-sam-razbor.md": "2026-12-30",
+    "content/publications/skazka-o-pete-razbor.md": "2026-12-31"
   },
   "note": "Даты последнего изменения по разделам. Обновляется скриптом scripts/last-updated.mjs из истории git; в CI без истории используется этот файл."
 }
